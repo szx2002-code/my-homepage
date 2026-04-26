@@ -1,41 +1,105 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
-    <title>Zixiao Shi - Personal Homepage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zixiao Shi - 个人主页</title>
     <style>
-        body {
-            text-align: center;
-            margin-top: 80px;
-            background: #f7fafc;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
             font-family: "Microsoft YaHei", sans-serif;
         }
-        h1 {
+        body {
+            background-color: #f0f4f8;
             color: #2d3748;
+            line-height: 1.6;
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #2b6cb0;
+            color: white;
+            font-size: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        h1 {
+            font-size: 28px;
+            color: #2b6cb0;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #718096;
+            margin-bottom: 30px;
         }
         h3 {
-            color: #4a5568;
-            margin-top: 30px;
+            color: #2d3748;
+            margin: 30px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+            text-align: left;
         }
         p {
-            font-size: 17px;
+            margin: 8px 0;
             color: #4a5568;
-            line-height: 1.6;
+            text-align: left;
+        }
+        .en {
+            color: #718096;
+            font-size: 15px;
+            text-align: left;
+        }
+        .contact-info {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .contact-info a {
+            color: #2b6cb0;
+            text-decoration: none;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
-    <h1>你好，我是 Zixiao Shi</h1>
-    <p>Hello, I'm Zixiao Shi.</p>
+    <div class="container">
+        <!-- 头像 -->
+        <div class="avatar">ZS</div>
 
-    <h3>研究方向 / Research Interests</h3>
-    <p>海洋岩土工程</p>
-    <p>Offshore Geotechnical Engineering</p>
+        <h1>你好，我是 Zixiao Shi</h1>
+        <p class="subtitle">Hello, I'm Zixiao Shi.</p>
 
-    <p>岩土工程中的热传导问题</p>
-    <p>Heat Conduction in Geotechnical Engineering</p>
+        <h3>研究方向 / Research Interests</h3>
+        <p>海洋岩土工程</p>
+        <p class="en">Offshore Geotechnical Engineering</p>
 
-    <p>物理信息神经网络（PINNs）与岩土工程结合</p>
-    <p>Physics-Informed Neural Networks (PINNs) for Geotechnical Engineering</p>
+        <p>岩土工程中的热传导问题</p>
+        <p class="en">Heat Conduction in Geotechnical Engineering</p>
+
+        <p>物理信息神经网络（PINNs）与岩土工程结合</p>
+        <p class="en">Physics-Informed Neural Networks (PINNs) for Geotechnical Engineering</p>
+
+        <h3>联系方式 / Contact</h3>
+        <div class="contact-info">
+            <p>GitHub: <a href="https://github.com/szx2002-code" target="_blank">@szx2002-code</a></p>
+            <p>邮箱: <a href="mailto:your-email@example.com">szx2002@sjtu.edu.cn</a></p>
+        </div>
+    </div>
 </body>
 </html>
